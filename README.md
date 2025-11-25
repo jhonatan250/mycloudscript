@@ -1,0 +1,2 @@
+# mycloudscript
+CloudScript for PlayFab
